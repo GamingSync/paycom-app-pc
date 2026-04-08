@@ -1,0 +1,8 @@
+[project]
+main_keyword      = "Paycom"   # e.g. "lucidchart full version free download"
+app_name          = "paycom app"   # e.g. "LucidChart"
+short_description = "Paycom is a comprehensive payroll and HR management app that streamlines workforce processes and employee self-service."   # e.g. "Professional diagramming tool for flowcharts and mind maps"
+meta_description  = "Explore the Paycom documentation site for a comprehensive download guide, detailed features overview, and answers to FAQs to enhance your experience with the Paycom app."   # 150-300 chars — shown in Google search results
+release_date      = "2026-04-08"   # e.g. "2026-04-07"
+
+additional_pages = ["paycom windows", "install paycom app", "paycom laptop"]
